@@ -11,8 +11,8 @@ const PORT = process.env.PORT || 6000;
 
 // Build allowed CORS origins from ALLOWED_ORIGINS + FRONTEND_URL
 const originList = [
-  ...(process.env.ALLOWED_ORIGINS || "http://localhost:5173,http://localhost:3000").split(","),
-  process.env.FRONTEND_URL || ""
+  ...(process.env.ALLOWED_ORIGINS || "https://react-assignment-source-control-new.vercel.app/").split(","),
+  process.env.FRONTEND_URL || "https://react-assignment-source-control-new.vercel.app/"
 ]
   .map((o) => o.trim().replace(/\/+$/, ""))
   .filter(Boolean);
